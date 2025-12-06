@@ -1,0 +1,16 @@
+import numpy as np
+
+def calculate_average(arr):
+    return np.mean(arr)
+
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+avg = calculate_average(numbers)
+print("Average of the numbers: ", avg)
+
+print("Hello world! This is a random message.")
+print("Random number: ", np.random.randint(1, 100))
+print("Square root of 16: ", np.sqrt(16))
+print("Sum of numbers from 1 to 10: ", np.sum(range(1, 11)))
+
+words = ["apple", "banana", "orange", "grape"]
+print("Random word: ", np.random.choice(words))
